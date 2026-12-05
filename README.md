@@ -4,6 +4,7 @@
 
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/select-menu-command)
 
+**Language:** JavaScript  
 `Discord` `Discord.js` `Slash Commands` `Select Menu` `Components` `Bot` `Code`
 
 ## 🚀 Setup
