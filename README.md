@@ -5,7 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/select-menu-command)
 
 **Language:** JavaScript  
-`Discord` `Discord.js` `Slash Commands` `Select Menu` `Components` `Bot` `Code`
+`Discord` `discord.js` `Slash Commands` `Select Menu` `Components` `Bot` `Code`
 
 ## 🚀 Setup
 1. Put the code in a `color.js` file inside the `commands` folder
