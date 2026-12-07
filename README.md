@@ -2,7 +2,7 @@
 
 > A /color slash command that shows a dropdown with options, receives the member's choice and updates the message. Useful for roles, settings and categories.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/select-menu-command)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/select-menu-command)
 
 **Language:** JavaScript  
 `Discord` `discord.js` `Slash Commands` `Select Menu` `Components` `Bot` `Code`
@@ -33,6 +33,6 @@ See [`color.js`](color.js).
 أمر سلاش /color يعرض قائمة منسدلة بخيارات، ويستقبل اختيار العضو ويحدّث الرسالة. مفيد للرتب والإعدادات والأقسام.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/select-menu-command/releases)
